@@ -111,7 +111,10 @@ Step 5: Reflash NAND Firmware
 
 Once the bootloader is restored, flash the NAND images as follows:
 
+.. note::
 
+   ⚠️ During this step, wait **3 seconds** before pressing Enter after running
+   each command. This ensures NAND operations complete successfully.
 .. code-block:: bash
 
    mount /dev/mmc0.0 /mnt/
@@ -127,8 +130,5 @@ Once the bootloader is restored, flash the NAND images as follows:
    ubiupdatevol /dev/nand0.root.ubi.oftree oftree
    cp phytec-imx6ul-.rootfs.ubifs /dev/nand0.root.ubi.root
    
-.. note::
 
-   ⚠️ During this step, wait **3 seconds** before pressing Enter after running
-   each command. This ensures NAND operations complete successfully.
 
