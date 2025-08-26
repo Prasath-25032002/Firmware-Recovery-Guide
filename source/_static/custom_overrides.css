@@ -1,0 +1,16 @@
+/* Auto-generated theme overrides */
+/* Ensure image/figure captions are centered (V2) */
+.figure .caption, div.figure p.caption, figure figcaption, div.figure .legend,
+.figure.align-left .caption, .figure.align-right .caption,
+div.figure.align-left p.caption, div.figure.align-right p.caption,
+figure.align-left figcaption, figure.align-right figcaption,
+div.figure.align-left .legend, div.figure.align-right .legend { text-align: center !important; }
+.figure:not(.align-left):not(.align-right) > img, div.figure:not(.align-left):not(.align-right) > a > img { display:block; margin-left:auto; margin-right:auto; }
+.rst-content img:not(.align-left):not(.align-right) { display:block; margin-left:auto; margin-right:auto; }
+.rst-content img:not(.align-left):not(.align-right) + p { text-align:center; }
+/* Multiline project name support */
+.wy-side-nav-search > a, .wy-side-nav-search > div.project, .sidebar-brand, .bd-sidebar .navbar-brand, .md-header__title { white-space: pre-line !important; line-height:1.15; }
+#indices-and-tables, h1#indices-and-tables, h2#indices-and-tables { display:none !important; }
+.wy-nav-content { max-width: 100.0% !important; }
+.content, .bd-content, .bd-main .bd-content .bd-article-container, .bd-page-width { max-width: 100.0% !important; }
+.md-grid { max-width: 100.0% !important; }
